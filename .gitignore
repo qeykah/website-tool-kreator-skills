@@ -1,0 +1,26 @@
+# Sistem operasi
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Dependensi dan hasil bangun
+node_modules/
+dist/
+build/
+.cache/
+
+# Lingkungan dan rahasia lokal
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Log dan berkas sementara
+*.log
+tmp/
+temp/

@@ -154,3 +154,13 @@ Laporan wajib memuat:
 Jangan berkata sudah fix sudah live sudah terindeks atau sudah aman bila
 bukti ujinya belum ada. Sebut ruang lingkup uji secara spesifik misalnya
 uji lokal lulus tetapi belum diuji di HP pemilik.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Baca `panduan/pendukung-animasi-visual-3d.md` bila tugas butuh gerakan halus atau partikel atau lapisan kedalaman pseudo 3D atau simulasi atau visual data.
+Fokus repo ini adalah antarmuka tool yang hidup cepat dan responsif.
+Urutan pilihan awalnya adalah react-spring atau anime.js lalu D3 atau PixiJS sesuai jenis tool.
+Kelima library pendukungnya adalah anime.js dan react-spring dan PixiJS dan p5.js dan D3.
+Library itu bukan mesin model 3D sejati dan agent wajib jujur soal batas pseudo 3D.
+Jangan menjalankan atau menyalin kode repo asing dan cek lisensi sebelum memakai library.
+Pilih satu mesin animasi utama per halaman agar bundle tidak berat. Sediakan pilihan gerak dikurangi dan uji di HP kelas bawah.

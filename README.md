@@ -77,3 +77,11 @@ pemilik situs.
 
 Gunakan adaptasi dan bagikan paket ini untuk belajar dan membangun tool
 dengan tetap menjaga atribusi sumber bila Anda menerbitkannya ulang.
+
+## Pendukung animasi visual dan produksi video 3D
+
+Repo ini sekarang punya `panduan/pendukung-animasi-visual-3d.md`.
+Panduan itu adaptasi metode anime.js dan react-spring dan PixiJS dan p5.js dan D3 untuk antarmuka tool yang hidup cepat dan responsif.
+Panduan membantu agent memilih library untuk gerakan halus dan partikel dan simulasi dan visual data dan lapisan kedalaman pseudo 3D.
+Kode repo asing tidak dijalankan dan tidak disalin.
+Lisensi tiap library wajib dicek ulang sebelum dipakai.
